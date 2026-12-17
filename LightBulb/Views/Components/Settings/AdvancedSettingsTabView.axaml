@@ -60,21 +60,6 @@
             <ToggleSwitch Grid.Column="1" IsChecked="{Binding IsAutoStartEnabled}" />
         </Grid>
 
-        <!--  Auto update  -->
-        <Grid
-            ColumnDefinitions="*,Auto"
-            IsVisible="{Binding IsAutoUpdateAllowed}"
-            ToolTip.Tip="{Binding LocalizationManager.AutoUpdateTooltip}"
-        >
-            <TextBlock
-                Grid.Column="0"
-                VerticalAlignment="Center"
-                Text="{Binding LocalizationManager.AutoUpdateLabel}"
-                TextTrimming="CharacterEllipsis"
-            />
-            <ToggleSwitch Grid.Column="1" IsChecked="{Binding IsAutoUpdateEnabled}" />
-        </Grid>
-
         <!--  Default to day time  -->
         <Grid
             ColumnDefinitions="*,Auto"

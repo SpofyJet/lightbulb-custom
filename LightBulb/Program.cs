@@ -24,7 +24,7 @@ public static class Program
     public static string ExecutableFilePath { get; } =
         Path.ChangeExtension(Assembly.Location, "exe");
 
-    public static string ProjectUrl { get; } = "https://github.com/SpofyJet/lightbulb-custom";
+    public static string ProjectUrl { get; } = "https://github.com/SpofyJet/teplo";
 
     public static string ProjectReleasesUrl { get; } = $"{ProjectUrl}/releases";
 

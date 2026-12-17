@@ -21,8 +21,8 @@ public partial class LocalizationManager
             [nameof(ClickToResetLabel)] = "Click to reset",
             [nameof(OffsetLabel)] = "offset",
             // Main window
-            [nameof(ToggleLightBulbTooltip)] = "Toggle LightBulb on/off",
-            [nameof(HideToTrayTooltip)] = "Hide LightBulb to the system tray",
+            [nameof(ToggleLightBulbTooltip)] = "Toggle Teplo on/off",
+            [nameof(HideToTrayTooltip)] = "Hide Teplo to the system tray",
             [nameof(PreviewText)] = "PREVIEW",
             [nameof(StopPreviewTooltip)] = "Stop preview",
             [nameof(StartPreviewTooltip)] = "Preview 24-hour cycle",
@@ -45,19 +45,16 @@ public partial class LocalizationManager
             [nameof(LanguageLabel)] = "Language",
             [nameof(LanguageTooltip)] = "Preferred user interface language",
             [nameof(StartWithWindowsLabel)] = "Start with Windows",
-            [nameof(StartWithWindowsTooltip)] = "Launch LightBulb at Windows startup",
-            [nameof(AutoUpdateLabel)] = "Auto-update",
-            [nameof(AutoUpdateTooltip)] =
-                "Keep LightBulb updated by automatically installing new versions as they become available",
+            [nameof(StartWithWindowsTooltip)] = "Launch Teplo at Windows startup",
             [nameof(DefaultToDayConfigLabel)] = "Default to day-time configuration",
             [nameof(DefaultToDayConfigTooltip)] =
-                "When LightBulb is disabled or paused, restore the configured day-time temperature and brightness instead of the default monitor gamma",
+                "When Teplo is disabled or paused, restore the configured day-time temperature and brightness instead of the default monitor gamma",
             [nameof(PauseWhenFullscreenLabel)] = "Pause when fullscreen",
             [nameof(PauseWhenFullscreenTooltip)] =
-                "Pause LightBulb when any fullscreen window is in the foreground",
+                "Pause Teplo when any fullscreen window is in the foreground",
             [nameof(GammaSmoothingLabel)] = "Gamma smoothing",
             [nameof(GammaSmoothingTooltip)] =
-                "Transition slowly when enabling or disabling LightBulb to give time for eyes to adjust",
+                "Transition slowly when enabling or disabling Teplo to give time for eyes to adjust",
             [nameof(GammaPollingLabel)] = "Gamma polling",
             [nameof(GammaPollingTooltip)] =
                 "Force-refresh monitor gamma at regular intervals to prevent other programs from overriding it",
@@ -71,14 +68,14 @@ public partial class LocalizationManager
                 Brightness during the day
 
                 Note that this brightness setting applies to the color gamma, not to the actual brightness of the monitor.
-                If your computer is already capable of auto-adjusting screen brightness based on lighting conditions (common for laptops), then it's recommended to disable LightBulb's brightness control by keeping both brightness settings at 100%.
+                If your computer is already capable of auto-adjusting screen brightness based on lighting conditions (common for laptops), then it's recommended to disable Teplo's brightness control by keeping both brightness settings at 100%.
                 """,
             [nameof(NightBrightnessLabel)] = "Night-time brightness:",
             [nameof(NightBrightnessTooltip)] = """
                 Brightness during the night
 
                 Note that this brightness setting applies to the color gamma, not to the actual brightness of the monitor.
-                If your computer is already capable of auto-adjusting screen brightness based on lighting conditions (common for laptops), then it's recommended to disable LightBulb's brightness control by keeping both brightness settings at 100%.
+                If your computer is already capable of auto-adjusting screen brightness based on lighting conditions (common for laptops), then it's recommended to disable Teplo's brightness control by keeping both brightness settings at 100%.
                 """,
             [nameof(TransitionDurationLabel)] = "Transition duration:",
             [nameof(TransitionDurationTooltip)] =
@@ -108,11 +105,10 @@ public partial class LocalizationManager
             [nameof(SetLocationTooltip)] = "Set location",
             [nameof(LocationErrorText)] = "Error resolving location, try again",
             // Hot key settings tab
-            [nameof(ToggleLightBulbHotkeyLabel)] = "Toggle LightBulb",
-            [nameof(ToggleLightBulbHotkeyTooltip)] = "Global hotkey to toggle LightBulb on/off",
+            [nameof(ToggleLightBulbHotkeyLabel)] = "Toggle Teplo",
+            [nameof(ToggleLightBulbHotkeyTooltip)] = "Global hotkey to toggle Teplo on/off",
             [nameof(ToggleWindowLabel)] = "Toggle window",
-            [nameof(ToggleWindowHotkeyTooltip)] =
-                "Global hotkey to show/hide LightBulb's main window",
+            [nameof(ToggleWindowHotkeyTooltip)] = "Global hotkey to show/hide Teplo's main window",
             [nameof(IncreaseTemperatureOffsetLabel)] = "Temperature offset ↑",
             [nameof(IncreaseTemperatureOffsetTooltip)] =
                 "Global hotkey to increase the current temperature offset",
@@ -132,7 +128,7 @@ public partial class LocalizationManager
             [nameof(AppWhitelistLabel)] = "Application whitelist",
             [nameof(RefreshAppsTooltip)] = "Refresh running applications",
             [nameof(PauseForWhitelistedTooltip)] =
-                "Pause LightBulb when one of the selected applications is in the foreground",
+                "Pause Teplo when one of the selected applications is in the foreground",
             // Tray icon context menu
             [nameof(TrayShowMenuItem)] = "Show",
             [nameof(TrayHideMenuItem)] = "Hide",
@@ -153,18 +149,11 @@ public partial class LocalizationManager
             [nameof(TrayExitMenuItem)] = "Exit",
             [nameof(TrayTooltipDisabled)] = "Disabled",
             // Dialog messages
-            [nameof(UpdateAvailableTitle)] = "Update available",
-            [nameof(UpdateAvailableMessage)] = """
-                Update to {0} v{1} has been downloaded.
-                Do you want to install it now?
-                """,
-            [nameof(InstallButton)] = "INSTALL",
             [nameof(CloseButton)] = "CLOSE",
             [nameof(UnstableBuildTitle)] = "Unstable build warning",
             [nameof(UnstableBuildMessage)] = """
                 You're using a development build of {0}. These builds are not thoroughly tested and may contain bugs.
-
-                Auto-updates are disabled for development builds. If you want to switch to a stable release, please download it manually.
+                Download a stable release from the releases page.
                 """,
             [nameof(SeeReleasesButton)] = "SEE RELEASES",
             [nameof(LimitedGammaRangeTitle)] = "Limited gamma range",

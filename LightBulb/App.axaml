@@ -10,7 +10,7 @@
     xmlns:materialStyles="clr-namespace:Material.Styles.Themes;assembly=Material.Styles"
     xmlns:sys="clr-namespace:System;assembly=System.Runtime"
     xmlns:vm="clr-namespace:LightBulb.ViewModels"
-    Name="LightBulb"
+    Name="Teplo"
     ActualThemeVariantChanged="Application_OnActualThemeVariantChanged"
 >
     <Application.DataTemplates>

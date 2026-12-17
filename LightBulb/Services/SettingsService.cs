@@ -95,9 +95,6 @@ public partial class SettingsService()
     public partial bool IsAutoStartEnabled { get; set; }
 
     [ObservableProperty]
-    public partial bool IsAutoUpdateEnabled { get; set; } = true;
-
-    [ObservableProperty]
     public partial bool IsDefaultToDayConfigurationEnabled { get; set; }
 
     [ObservableProperty]

@@ -35,14 +35,6 @@ public class AdvancedSettingsTabViewModel(
         set => SettingsService.IsAutoStartEnabled = value;
     }
 
-    public bool IsAutoUpdateAllowed { get; } = StartOptions.Current.IsAutoUpdateAllowed;
-
-    public bool IsAutoUpdateEnabled
-    {
-        get => SettingsService.IsAutoUpdateEnabled;
-        set => SettingsService.IsAutoUpdateEnabled = value;
-    }
-
     public bool IsDefaultToDayConfigurationEnabled
     {
         get => SettingsService.IsDefaultToDayConfigurationEnabled;

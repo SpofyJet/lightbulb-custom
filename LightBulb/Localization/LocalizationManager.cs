@@ -109,8 +109,6 @@ public partial class LocalizationManager
     public string LanguageTooltip => Get();
     public string StartWithWindowsLabel => Get();
     public string StartWithWindowsTooltip => Get();
-    public string AutoUpdateLabel => Get();
-    public string AutoUpdateTooltip => Get();
     public string DefaultToDayConfigLabel => Get();
     public string DefaultToDayConfigTooltip => Get();
     public string PauseWhenFullscreenLabel => Get();
@@ -196,9 +194,6 @@ public partial class LocalizationManager
 
     // ---- Dialog messages ----
 
-    public string UpdateAvailableTitle => Get();
-    public string UpdateAvailableMessage => Get();
-    public string InstallButton => Get();
     public string CloseButton => Get();
     public string UnstableBuildTitle => Get();
     public string UnstableBuildMessage => Get();

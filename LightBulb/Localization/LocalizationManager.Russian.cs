@@ -20,8 +20,8 @@ public partial class LocalizationManager
             [nameof(ClickToResetLabel)] = "Нажмите, чтобы сбросить",
             [nameof(OffsetLabel)] = "сдвиг",
             // Main window
-            [nameof(ToggleLightBulbTooltip)] = "Включить или выключить LightBulb",
-            [nameof(HideToTrayTooltip)] = "Свернуть LightBulb в трей",
+            [nameof(ToggleLightBulbTooltip)] = "Включить или выключить Teplo",
+            [nameof(HideToTrayTooltip)] = "Свернуть Teplo в трей",
             [nameof(PreviewText)] = "ПРОСМОТР",
             [nameof(StopPreviewTooltip)] = "Остановить просмотр",
             [nameof(StartPreviewTooltip)] = "Показать цикл за сутки",
@@ -44,15 +44,13 @@ public partial class LocalizationManager
             [nameof(LanguageLabel)] = "Язык",
             [nameof(LanguageTooltip)] = "Язык интерфейса",
             [nameof(StartWithWindowsLabel)] = "Запускать с Windows",
-            [nameof(StartWithWindowsTooltip)] = "Запускать LightBulb при входе в Windows",
-            [nameof(AutoUpdateLabel)] = "Автообновление",
-            [nameof(AutoUpdateTooltip)] = "Скачивать и ставить новые версии автоматически",
+            [nameof(StartWithWindowsTooltip)] = "Запускать Teplo при входе в Windows",
             [nameof(DefaultToDayConfigLabel)] = "Дневной режим вместо обычного",
             [nameof(DefaultToDayConfigTooltip)] =
-                "Когда LightBulb выключен или на паузе, держать дневные температуру и яркость, а не стандартные цвета монитора",
+                "Когда Teplo выключен или на паузе, держать дневные температуру и яркость, а не стандартные цвета монитора",
             [nameof(PauseWhenFullscreenLabel)] = "Пауза в полноэкранном режиме",
             [nameof(PauseWhenFullscreenTooltip)] =
-                "Ставить LightBulb на паузу, когда открыто окно во весь экран",
+                "Ставить Teplo на паузу, когда открыто окно во весь экран",
             [nameof(GammaSmoothingLabel)] = "Плавное включение",
             [nameof(GammaSmoothingTooltip)] =
                 "Менять цвет плавно при включении и выключении, чтобы глаза успели привыкнуть",
@@ -106,11 +104,10 @@ public partial class LocalizationManager
             [nameof(SetLocationTooltip)] = "Сохранить место",
             [nameof(LocationErrorText)] = "Не удалось найти место, попробуйте ещё раз",
             // Hot key settings tab
-            [nameof(ToggleLightBulbHotkeyLabel)] = "Вкл/выкл LightBulb",
-            [nameof(ToggleLightBulbHotkeyTooltip)] = "Клавиши для включения и выключения LightBulb",
+            [nameof(ToggleLightBulbHotkeyLabel)] = "Вкл/выкл Teplo",
+            [nameof(ToggleLightBulbHotkeyTooltip)] = "Клавиши для включения и выключения Teplo",
             [nameof(ToggleWindowLabel)] = "Показать/скрыть окно",
-            [nameof(ToggleWindowHotkeyTooltip)] =
-                "Клавиши, чтобы показать или скрыть окно LightBulb",
+            [nameof(ToggleWindowHotkeyTooltip)] = "Клавиши, чтобы показать или скрыть окно Teplo",
             [nameof(IncreaseTemperatureOffsetLabel)] = "Холоднее",
             [nameof(IncreaseTemperatureOffsetTooltip)] = "Клавиши, чтобы сделать цвет холоднее",
             [nameof(DecreaseTemperatureOffsetLabel)] = "Теплее",
@@ -126,7 +123,7 @@ public partial class LocalizationManager
             [nameof(AppWhitelistLabel)] = "Исключения",
             [nameof(RefreshAppsTooltip)] = "Обновить список запущенных программ",
             [nameof(PauseForWhitelistedTooltip)] =
-                "Ставить LightBulb на паузу, когда открыта одна из выбранных программ",
+                "Ставить Teplo на паузу, когда открыта одна из выбранных программ",
             // Tray icon context menu
             [nameof(TrayShowMenuItem)] = "Показать",
             [nameof(TrayHideMenuItem)] = "Скрыть",
@@ -147,18 +144,11 @@ public partial class LocalizationManager
             [nameof(TrayExitMenuItem)] = "Выход",
             [nameof(TrayTooltipDisabled)] = "Выключен",
             // Dialog messages
-            [nameof(UpdateAvailableTitle)] = "Есть обновление",
-            [nameof(UpdateAvailableMessage)] = """
-                Скачана новая версия {0} v{1}.
-                Установить сейчас?
-                """,
-            [nameof(InstallButton)] = "УСТАНОВИТЬ",
             [nameof(CloseButton)] = "ЗАКРЫТЬ",
             [nameof(UnstableBuildTitle)] = "Тестовая сборка",
             [nameof(UnstableBuildMessage)] = """
                 Это тестовая сборка {0}, в ней могут быть ошибки.
-
-                Автообновление в тестовых сборках выключено. Стабильную версию скачайте вручную.
+                Стабильную версию скачайте на странице выпусков.
                 """,
             [nameof(SeeReleasesButton)] = "К ВЕРСИЯМ",
             [nameof(LimitedGammaRangeTitle)] = "Ограничение тёплых цветов",

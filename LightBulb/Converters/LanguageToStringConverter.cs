@@ -18,8 +18,7 @@ public class LanguageToStringConverter : IValueConverter
         value is Language language
             ? language switch
             {
-                Language.ChineseSimplified => "Simplified Chinese",
-                Language.ChineseTraditional => "Traditional Chinese",
+                Language.Russian => "Русский",
                 _ => language.ToString(),
             }
             : default;

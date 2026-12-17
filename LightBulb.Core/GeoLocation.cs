@@ -99,18 +99,6 @@ public partial record struct GeoLocation
         return TryParseSigned(value) ?? TryParseSuffixed(value);
     }
 
-    public static async Task<GeoLocation> GetCurrentAsync()
-    {
-        // HTTPS isn't supported by this endpoint
-        const string url = "http://ip-api.com/json";
-        var json = await Http.Client.GetJsonAsync(url);
-
-        var latitude = json.GetProperty("lat").GetDouble();
-        var longitude = json.GetProperty("lon").GetDouble();
-
-        return new GeoLocation(latitude, longitude);
-    }
-
     public static async Task<GeoLocation> SearchAsync(string query)
     {
         var queryEncoded = Uri.EscapeDataString(query);

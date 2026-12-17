@@ -29,7 +29,6 @@ public partial class LocationSettingsTabViewModel : SettingsTabViewModelBase
     public override string DisplayName => LocalizationManager.LocationTabName;
 
     [ObservableProperty]
-    [NotifyCanExecuteChangedFor(nameof(AutoResolveLocationCommand))]
     [NotifyCanExecuteChangedFor(nameof(ResolveLocationCommand))]
     public partial bool IsBusy { get; set; }
 
@@ -62,31 +61,6 @@ public partial class LocationSettingsTabViewModel : SettingsTabViewModelBase
     {
         get => SettingsService.Location;
         set => SettingsService.Location = value;
-    }
-
-    private bool CanAutoResolveLocation() => !IsBusy;
-
-    [RelayCommand(CanExecute = nameof(CanAutoResolveLocation))]
-    private async Task AutoResolveLocationAsync()
-    {
-        if (IsBusy)
-            return;
-
-        IsBusy = true;
-        IsLocationError = false;
-
-        try
-        {
-            Location = await GeoLocation.GetCurrentAsync();
-        }
-        catch
-        {
-            IsLocationError = true;
-        }
-        finally
-        {
-            IsBusy = false;
-        }
     }
 
     private bool CanResolveLocation() =>

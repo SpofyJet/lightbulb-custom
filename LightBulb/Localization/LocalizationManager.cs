@@ -41,30 +41,10 @@ public partial class LocalizationManager : ObservableObject, IDisposable
             Language.System =>
                 CultureInfo.CurrentUICulture.ThreeLetterISOLanguageName.ToLowerInvariant() switch
                 {
-                    "ukr" => UkrainianLocalization,
-                    "deu" => GermanLocalization,
-                    "fra" => FrenchLocalization,
-                    "spa" => SpanishLocalization,
-                    "zho"
-                        when CultureInfo
-                            .CurrentUICulture.GetSelfAndParents()
-                            .Any(c =>
-                                string.Equals(c.Name, "zh-Hans", StringComparison.OrdinalIgnoreCase)
-                            ) => ChineseSimplifiedLocalization,
-                    "zho"
-                        when CultureInfo
-                            .CurrentUICulture.GetSelfAndParents()
-                            .Any(c =>
-                                string.Equals(c.Name, "zh-Hant", StringComparison.OrdinalIgnoreCase)
-                            ) => ChineseTraditionalLocalization,
+                    "rus" => RussianLocalization,
                     _ => EnglishLocalization,
                 },
-            Language.Ukrainian => UkrainianLocalization,
-            Language.German => GermanLocalization,
-            Language.French => FrenchLocalization,
-            Language.Spanish => SpanishLocalization,
-            Language.ChineseSimplified => ChineseSimplifiedLocalization,
-            Language.ChineseTraditional => ChineseTraditionalLocalization,
+            Language.Russian => RussianLocalization,
             _ => EnglishLocalization,
         };
 
@@ -165,7 +145,6 @@ public partial class LocalizationManager
     public string SunriseTimeLabel => Get();
     public string SunsetTimeLabel => Get();
     public string YourLocationLabel => Get();
-    public string AutoDetectLocationTooltip => Get();
     public string LocationQueryTooltip => Get();
     public string SetLocationTooltip => Get();
     public string LocationErrorText => Get();
@@ -221,9 +200,6 @@ public partial class LocalizationManager
     public string UpdateAvailableMessage => Get();
     public string InstallButton => Get();
     public string CloseButton => Get();
-    public string UkraineSupportTitle => Get();
-    public string UkraineSupportMessage => Get();
-    public string LearnMoreButton => Get();
     public string UnstableBuildTitle => Get();
     public string UnstableBuildMessage => Get();
     public string SeeReleasesButton => Get();

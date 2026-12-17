@@ -6,10 +6,10 @@ AppId={{892F745F-A497-42ED-B503-8D74936D0BEB}
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppVerName={#AppName} {#AppVersion}
-AppPublisher="Tyrrrz"
-AppPublisherURL="https://github.com/Tyrrrz/LightBulb"
-AppSupportURL="https://github.com/Tyrrrz/LightBulb/issues"
-AppUpdatesURL="https://github.com/Tyrrrz/LightBulb/releases"
+AppPublisher="SpofyJet"
+AppPublisherURL="https://github.com/SpofyJet/lightbulb-custom"
+AppSupportURL="https://github.com/SpofyJet/lightbulb-custom/issues"
+AppUpdatesURL="https://github.com/SpofyJet/lightbulb-custom/releases"
 AppMutex=LightBulb_Identity
 DefaultDirName={autopf}\{#AppName}
 DefaultGroupName={#AppName}
@@ -33,7 +33,6 @@ Source: "Source\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs
 [Icons]
 Name: "{group}\{#AppName}"; Filename: "{app}\LightBulb.exe"
 Name: "{group}\{cm:UninstallProgram,{#AppName}}"; Filename: "{uninstallexe}"
-Name: "{group}\{#AppName} on Github"; Filename: "https://github.com/Tyrrrz/LightBulb"
 
 [Registry]
 Root: HKLM; Subkey: "Software\Microsoft\Windows NT\CurrentVersion\ICM"; ValueType: dword; ValueName: "GdiICMGammaRange"; ValueData: "256"

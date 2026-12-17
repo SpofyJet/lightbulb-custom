@@ -95,22 +95,10 @@
         >
             <!--  Location  -->
             <TextBlock Text="{Binding LocalizationManager.YourLocationLabel}" />
-            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
-                <!--  Autodetect  -->
-                <Button
-                    Grid.Column="0"
-                    Padding="4"
-                    VerticalAlignment="Center"
-                    Command="{Binding AutoResolveLocationCommand}"
-                    Theme="{DynamicResource MaterialFlatButton}"
-                    ToolTip.Tip="{Binding LocalizationManager.AutoDetectLocationTooltip}"
-                >
-                    <materialIcons:MaterialIcon Width="24" Height="24" Kind="Location" />
-                </Button>
-
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
                 <!--  Location query  -->
                 <TextBox
-                    Grid.Column="1"
+                    Grid.Column="0"
                     VerticalAlignment="Center"
                     IsEnabled="{Binding !IsBusy}"
                     Text="{Binding LocationQuery}"
@@ -127,7 +115,7 @@
 
                 <!--  Set  -->
                 <Button
-                    Grid.Column="2"
+                    Grid.Column="1"
                     Padding="4"
                     VerticalAlignment="Center"
                     Command="{Binding ResolveLocationCommand}"

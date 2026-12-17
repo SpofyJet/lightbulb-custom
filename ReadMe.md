@@ -1,57 +1,11 @@
-# LightBulb
+# LightBulb (custom)
 
-[![Status](https://img.shields.io/badge/status-maintenance-ffd700.svg)](https://github.com/Tyrrrz/.github/blob/prime/docs/project-status.md)
-[![Build](https://img.shields.io/github/actions/workflow/status/Tyrrrz/LightBulb/main.yml?branch=prime)](https://github.com/Tyrrrz/LightBulb/actions)
-[![Coverage](https://img.shields.io/codecov/c/github/Tyrrrz/LightBulb/prime)](https://codecov.io/gh/Tyrrrz/LightBulb)
-[![Release](https://img.shields.io/github/release/Tyrrrz/LightBulb.svg)](https://github.com/Tyrrrz/LightBulb/releases)
-[![Downloads](https://img.shields.io/github/downloads/Tyrrrz/LightBulb/total.svg)](https://github.com/Tyrrrz/LightBulb/releases)
-[![Discord](https://img.shields.io/discord/869237470565392384?label=discord)](https://discord.gg/2SUWKFnHSm)
+Своя сборка [LightBulb](https://github.com/Tyrrrz/LightBulb) для Windows x64: тёплый экран по закату.
 
-<table>
-    <tr>
-        <td width="99999" align="center">Development of this project is entirely funded by the community. <b><a href="https://tyrrrz.me/donate">Consider donating to support!</a></b></td>
-    </tr>
-</table>
+- сразу тёплый цвет при запуске ночью, без белой вспышки
+- цвет удерживается, если Windows или игра его сбросили
+- ночь 3400K / 85%; Alt+End вкл/выкл, Alt+PgUp/PgDn яркость, Alt+Home сброс
+- русский интерфейс; место — по городу или координатам, без определения по IP
+- обновления из этого репозитория
 
-<p align="center">
-    <img src="favicon.png" alt="Icon" />
-</p>
-
-> **Made in 🇺🇦 Ukraine — [despite Russia's best efforts](https://tyrrrz.me/ukraine)**.
-> Using this project or its source code comes with the implicit agreement that you condemn Russia's war of aggression against Ukraine, recognize Russia as a terrorist state, and support Ukraine's territorial integrity.
-
-**LightBulb** is an application that reduces eyestrain produced by staring at a computer screen when working late hours.
-As the day goes on, it continuously adjusts gamma, transitioning the display color temperature from cold blue in the afternoon to warm yellow during the night.
-Its primary objective is to match the color of the screen to the light sources of your surrounding environment — sunlight during the day and artificial light during the night.
-**LightBulb** has minimal impact on performance and offers many customization options.
-
-## Download
-
-- 🟢 [**Stable release**](https://github.com/Tyrrrz/LightBulb/releases)
-- 🟠 [CI build](https://github.com/Tyrrrz/LightBulb/actions/workflows/main.yml)
-- 📦 [WinGet](https://winget.run/pkg/Tyrrrz/LightBulb): `winget install Tyrrrz.LightBulb` (community-maintained)
-- 📦 [Scoop](https://scoop.sh/#/apps?q=LightBulb&p=1&id=9639ce8d7756b4c8a252368ef718c25b5a3b4ce0): `scoop install extras/lightbulb` (community-maintained)
-- 📦 [Chocolatey](https://push.chocolatey.org/packages/lightbulb): `choco install lightbulb` (community-maintained)
-
-> [!NOTE]
-> Community-maintained packages are published independently from this repository and may not always be up to date with the latest release.
-
-> [!NOTE]
-> If you're unsure which build is right for your system, consult with [this page](https://useragent.cc) to determine your OS and CPU architecture.
-
-## Features
-
-- Extensive customization options
-- Location-based sunrise and sunset times
-- Manual sunrise and sunset times
-- Whitelist for color-sensitive applications
-- Global hotkeys for adjusting on the fly
-- Smooth gamma transitions
-- Minimal performance impact
-- Works without internet connection
-
-## Screenshots
-
-| Dashboard | Settings |
-| :---: | :---: |
-| ![Dashboard](.assets/dashboard.png) | ![Settings](.assets/settings.png) |
+Установщик и portable — в [Releases](https://github.com/SpofyJet/lightbulb-custom/releases). Лицензия MIT — License.txt.

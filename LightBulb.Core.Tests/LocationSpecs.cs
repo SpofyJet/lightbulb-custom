@@ -113,15 +113,4 @@ public class LocationSpecs
         location.Latitude.Should().BeApproximately(50.4500, 0.01);
         location.Longitude.Should().BeApproximately(30.5241, 0.01);
     }
-
-    [Test]
-    public async Task I_can_configure_my_location_by_inferring_it_from_my_IP_address()
-    {
-        // Act
-        var location = await GeoLocation.GetCurrentAsync();
-
-        // Assert
-        location.Latitude.Should().NotBe(default);
-        location.Longitude.Should().NotBe(default);
-    }
 }

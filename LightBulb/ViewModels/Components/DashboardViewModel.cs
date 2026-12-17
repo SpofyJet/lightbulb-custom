@@ -35,6 +35,7 @@ public partial class DashboardViewModel : ViewModelBase
     private IDisposable? _enableAfterDelayRegistration;
     private ColorConfiguration? _configurationSmoothingSource;
     private ColorConfiguration? _configurationSmoothingTarget;
+    private bool _isConfigurationApplied;
 
     public DashboardViewModel(
         SettingsService settingsService,
@@ -347,8 +348,10 @@ public partial class DashboardViewModel : ViewModelBase
 
     private void UpdateConfiguration()
     {
+        // Apply the target right away on startup: fading in from 6600K would flash white at night
         var isSmooth =
-            !IsCyclePreviewEnabled
+            _isConfigurationApplied
+            && !IsCyclePreviewEnabled
             && CurrentConfiguration != TargetConfiguration
             && _settingsService.IsConfigurationSmoothingEnabled
             && _settingsService.ConfigurationSmoothingMaxDuration.TotalSeconds >= 0.1;
@@ -403,6 +406,7 @@ public partial class DashboardViewModel : ViewModelBase
         }
 
         _gammaService.SetGamma(CurrentConfiguration);
+        _isConfigurationApplied = true;
     }
 
     private void UpdateIsPaused()

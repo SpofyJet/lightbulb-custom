@@ -13,8 +13,8 @@ public class UpdateService(SettingsService settingsService) : IDisposable
     private readonly IUpdateManager? _updateManager = StartOptions.Current.IsAutoUpdateAllowed
         ? new UpdateManager(
             new GithubPackageResolver(
-                "Tyrrrz",
-                "LightBulb",
+                "SpofyJet",
+                "lightbulb-custom",
                 // Examples:
                 // LightBulb.win-arm64.zip
                 // LightBulb.win-x64.zip

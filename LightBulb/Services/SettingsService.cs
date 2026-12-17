@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Text.Json.Serialization;
+using Avalonia.Input;
 using Cogwheel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using LightBulb.Core;
@@ -35,7 +36,7 @@ public partial class SettingsService()
     public partial bool IsFirstTimeExperienceEnabled { get; set; } = true;
 
     [ObservableProperty]
-    public partial bool IsUkraineSupportMessageEnabled { get; set; } = true;
+    public partial bool IsUkraineSupportMessageEnabled { get; set; }
 
     [ObservableProperty]
     [JsonIgnore] // comes from registry
@@ -55,7 +56,7 @@ public partial class SettingsService()
     public partial ColorConfiguration DayConfiguration { get; set; } = new(6600, 1);
 
     [ObservableProperty]
-    public partial ColorConfiguration NightConfiguration { get; set; } = new(3900, 0.85);
+    public partial ColorConfiguration NightConfiguration { get; set; } = new(3400, 0.85);
 
     [ObservableProperty]
     public partial TimeSpan ConfigurationTransitionDuration { get; set; } =
@@ -109,7 +110,7 @@ public partial class SettingsService()
     public partial bool IsPauseWhenFullScreenEnabled { get; set; }
 
     [ObservableProperty]
-    public partial bool IsGammaPollingEnabled { get; set; }
+    public partial bool IsGammaPollingEnabled { get; set; } = true;
 
     // Application whitelist
 
@@ -122,7 +123,7 @@ public partial class SettingsService()
     // HotKeys
 
     [ObservableProperty]
-    public partial HotKey ToggleHotKey { get; set; }
+    public partial HotKey ToggleHotKey { get; set; } = new(PhysicalKey.End, KeyModifiers.Alt);
 
     [ObservableProperty]
     [JsonPropertyName("FocusWindowHotKey")]
@@ -135,13 +136,16 @@ public partial class SettingsService()
     public partial HotKey DecreaseTemperatureOffsetHotKey { get; set; }
 
     [ObservableProperty]
-    public partial HotKey IncreaseBrightnessOffsetHotKey { get; set; }
+    public partial HotKey IncreaseBrightnessOffsetHotKey { get; set; } =
+        new(PhysicalKey.PageUp, KeyModifiers.Alt);
 
     [ObservableProperty]
-    public partial HotKey DecreaseBrightnessOffsetHotKey { get; set; }
+    public partial HotKey DecreaseBrightnessOffsetHotKey { get; set; } =
+        new(PhysicalKey.PageDown, KeyModifiers.Alt);
 
     [ObservableProperty]
-    public partial HotKey ResetConfigurationOffsetHotKey { get; set; }
+    public partial HotKey ResetConfigurationOffsetHotKey { get; set; } =
+        new(PhysicalKey.Home, KeyModifiers.Alt);
 
     public override void Reset()
     {

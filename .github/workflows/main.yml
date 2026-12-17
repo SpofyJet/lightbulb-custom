@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - prime
+      - custom
     tags:
       - "*"
   pull_request:
     branches:
-      - prime
+      - custom
 
 env:
   DOTNET_SKIP_FIRST_TIME_EXPERIENCE: true
@@ -75,23 +75,11 @@ jobs:
           --report-github
           --report-github-summary-include-passed false
           --report-github-summary-include-skipped false
-          --coverage
-          --coverage-output-format cobertura
-          --coverage-output coverage.cobertura.xml
-
-      - name: Upload coverage
-        if: ${{ !cancelled() }}
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
-        with:
-          token: ${{ secrets.CODECOV_TOKEN }}
-          directory: TestResults
 
   pack:
     strategy:
       matrix:
         rid:
-          - win-arm64
-          - win-x86
           - win-x64
 
     # Needs to run on Windows to create the installer
@@ -173,8 +161,6 @@ jobs:
     strategy:
       matrix:
         rid:
-          - win-arm64
-          - win-x86
           - win-x64
 
     runs-on: ubuntu-latest
@@ -212,26 +198,3 @@ jobs:
           LightBulb.${{ matrix.rid }}.zip
           LightBulb-Installer.${{ matrix.rid }}.exe
           --repo ${{ github.event.repository.full_name }}
-
-  notify:
-    needs: deploy
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-
-    permissions:
-      contents: read
-
-    steps:
-      - name: Notify Discord
-        uses: tyrrrz/action-http-request@110f1a0f0f7e91c3b2de349539249f4573c243fa # 1.1.5
-        with:
-          url: ${{ secrets.DISCORD_WEBHOOK }}
-          method: POST
-          headers: |
-            Content-Type: application/json; charset=UTF-8
-          body: |
-            {
-              "avatar_url": "https://raw.githubusercontent.com/${{ github.event.repository.full_name }}/${{ github.ref_name }}/favicon.png",
-              "content": "[**${{ github.event.repository.name }}**](<${{ github.event.repository.html_url }}>) v${{ github.ref_name }} has been released!"
-            }
-          retry-count: 5
